@@ -1,0 +1,7 @@
+{
+  "entries": [
+    { "at": "2026-01-03T15:20:00.000Z", "type": "due-changed", "course": "DEMO 101", "title": "Problem set 1", "from": "2026-01-12", "to": "2026-01-14" },
+    { "at": "2026-01-03T15:20:00.000Z", "type": "points-changed", "course": "DEMO 202", "title": "Lab 1", "from": 20, "to": 25 },
+    { "at": "2026-01-02T09:05:00.000Z", "type": "added", "course": "DEMO 303", "title": "Discussion post 1", "dueDate": "2026-01-16", "points": 10 }
+  ]
+}

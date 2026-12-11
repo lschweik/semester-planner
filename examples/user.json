@@ -1,0 +1,9 @@
+{
+  "events": [
+    { "id": "evt_demo1", "title": "Study group", "date": "2026-01-07", "start": "15:00", "end": "16:30", "kind": "personal", "note": "" }
+  ],
+  "taskState": {
+    "canvas:1001:9101": { "hoursOverride": 4, "note": "Harder than the points suggest" }
+  },
+  "prefs": { "reminderLeadMinutes": 30, "dailyDigestHour": 8 }
+}

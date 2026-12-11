@@ -1,0 +1,28 @@
+{
+  "semester": { "start": "2026-01-05", "end": "2026-02-15" },
+  "classes": [
+    { "code": "DEMO 101", "title": "Intro to Examples", "days": ["M", "W"], "start": "10:00", "end": "11:00", "canvasId": 1001 },
+    { "code": "DEMO 202", "title": "Sample Data Lab", "days": ["T", "R"], "start": "13:00", "end": "14:30", "canvasId": 1002 },
+    { "code": "DEMO 303", "title": "Online Seminar", "async": true, "canvasId": 1003 }
+  ],
+  "athletics": [
+    { "date": "2026-01-05", "start": "09:30", "end": "11:30", "type": "training", "label": "Team training" },
+    { "date": "2026-01-06", "start": "14:00", "end": "16:00", "type": "training", "label": "Team training" },
+    { "date": "2026-01-08", "start": "16:00", "end": "18:00", "type": "training", "label": "Team training" },
+    { "date": "2026-01-10", "start": "12:00", "end": "15:00", "type": "game", "label": "Away game", "assumed": true },
+    { "date": "2026-01-12", "start": "09:30", "end": "11:30", "type": "training", "label": "Team training" },
+    { "date": "2026-01-13", "start": "14:00", "end": "16:00", "type": "training", "label": "Team training" },
+    { "date": "2026-01-14", "start": "09:30", "end": "11:30", "type": "training", "label": "Team training" },
+    { "date": "2026-01-15", "start": "16:00", "end": "18:00", "type": "training", "label": "Team training" },
+    { "date": "2026-01-17", "type": "off", "label": "Rest day" },
+    { "date": "2026-01-19", "start": "09:30", "end": "11:30", "type": "training", "label": "Team training" },
+    { "date": "2026-01-20", "start": "14:00", "end": "16:00", "type": "training", "label": "Team training" },
+    { "date": "2026-01-22", "start": "16:00", "end": "18:00", "type": "training", "label": "Team training" }
+  ],
+  "commitments": [
+    { "date": "2026-01-09", "start": "18:00", "end": "20:00", "kind": "commitment", "label": "Department showcase" },
+    { "date": "2026-01-21", "start": "12:00", "end": "13:30", "kind": "commitment", "label": "Advising appointment", "assumed": true }
+  ],
+  "breaks": [{ "start": "2026-01-26", "end": "2026-01-30", "label": "Reading week" }],
+  "studyPrefs": { "earliest": "08:00", "latest": "21:00", "minBlockMinutes": 30, "maxBlockMinutes": 90, "maxHoursPerDay": 4, "bufferBeforeClassMinutes": 15, "bufferAfterAthleticsMinutes": 30 }
+}

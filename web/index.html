@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Semester Lineup</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="brand">
+    <h1>Semester Lineup</h1>
+    <span id="synced" class="synced"></span>
+  </div>
+  <div class="controls">
+    <div class="nav">
+      <button id="prev" aria-label="Previous week">‹</button>
+      <button id="today">Today</button>
+      <button id="next" aria-label="Next week">›</button>
+    </div>
+    <span id="range" class="range"></span>
+    <div class="spacer"></div>
+    <button id="notify" class="ghost">Enable notifications</button>
+    <button id="showChanges" class="ghost">Changes <span id="changeCount" class="badge" hidden></span></button>
+  </div>
+</header>
+
+<main>
+  <section class="gridwrap">
+    <div id="dayheads" class="dayheads"></div>
+    <div class="scroller">
+      <div id="grid" class="grid">
+        <div id="axis" class="axis"></div>
+        <div id="cols" class="cols"></div>
+      </div>
+    </div>
+  </section>
+
+  <aside class="side">
+    <div class="panel">
+      <h2>This week</h2>
+      <dl id="summary" class="summary"></dl>
+    </div>
+    <div class="panel">
+      <h2>Doesn't fit</h2>
+      <ul id="unscheduled" class="mini"></ul>
+    </div>
+    <div class="panel">
+      <h2>Legend</h2>
+      <ul class="legend">
+        <li><span class="sw sw--class"></span>Class</li>
+        <li><span class="sw sw--ath"></span>Athletics</li>
+        <li><span class="sw sw--personal"></span>Your events</li>
+        <li><span class="sw sw--graded"></span>Graded assignment</li>
+        <li><span class="sw sw--reading"></span>Readings / projected</li>
+      </ul>
+      <p class="hint">Click any empty space to add an event. Click a block to edit it.</p>
+    </div>
+  </aside>
+</main>
+
+<!-- Event editor -->
+<dialog id="evtDlg">
+  <form method="dialog" id="evtForm">
+    <h3 id="evtTitle">New event</h3>
+    <label>Title <input name="title" required maxlength="200" autocomplete="off"></label>
+    <div class="row">
+      <label>Date <input name="date" type="date" required></label>
+      <label>Start <input name="start" type="time" required></label>
+      <label>End <input name="end" type="time" required></label>
+    </div>
+    <label>Type
+      <select name="kind">
+        <option value="personal">Personal</option>
+        <option value="appointment">Appointment</option>
+        <option value="athletics">Athletics</option>
+        <option value="class">Class / academic</option>
+        <option value="work">Work</option>
+      </select>
+    </label>
+    <label>Note <textarea name="note" rows="2" maxlength="1000"></textarea></label>
+    <p id="evtErr" class="err" hidden></p>
+    <menu>
+      <button type="button" id="evtDelete" class="danger" hidden>Delete</button>
+      <div class="spacer"></div>
+      <button type="button" id="evtCancel" class="ghost">Cancel</button>
+      <button type="button" id="evtSave" class="primary">Save</button>
+    </menu>
+  </form>
+</dialog>
+
+<!-- Study session / task -->
+<dialog id="taskDlg">
+  <form method="dialog">
+    <h3 id="taskTitle">Task</h3>
+    <p id="taskMeta" class="meta"></p>
+    <div class="row">
+      <label>Hours actually spent <input id="taskLogged" type="number" min="0" step="0.25"></label>
+      <label>Override estimate (h) <input id="taskOverride" type="number" min="0" step="0.25" placeholder="auto"></label>
+    </div>
+    <label>Correct the due date <input id="taskDue" type="date"></label>
+    <label>Note <textarea id="taskNote" rows="2" maxlength="1000"></textarea></label>
+    <label class="check"><input id="taskDone" type="checkbox"> Mark complete</label>
+    <menu>
+      <a id="taskLink" class="ghost" target="_blank" rel="noopener" hidden>Open in Canvas</a>
+      <div class="spacer"></div>
+      <button type="button" id="taskCancel" class="ghost">Cancel</button>
+      <button type="button" id="taskSave" class="primary">Save</button>
+    </menu>
+  </form>
+</dialog>
+
+<!-- Change log -->
+<dialog id="chgDlg">
+  <form method="dialog">
+    <h3>What instructors changed</h3>
+    <ul id="chgList" class="chglist"></ul>
+    <menu><div class="spacer"></div><button type="button" id="chgClose" class="primary">Close</button></menu>
+  </form>
+</dialog>
+
+<div id="toast" class="toast" hidden></div>
+<script src="/app.js"></script>
+</body>
+</html>

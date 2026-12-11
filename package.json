@@ -1,0 +1,26 @@
+{
+  "name": "semester-planner",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Canvas-backed workload planner that schedules study time around classes and athletics.",
+  "scripts": {
+    "start": "node server.js",
+    "sync": "node cli.js sync",
+    "remind": "node reminders.mjs --watch",
+    "conflicts": "node cli.js conflicts",
+    "changes": "node cli.js changes",
+    "week": "node cli.js week",
+    "plan": "node cli.js plan",
+    "demo": "node tools/setup-demo.mjs",
+    "upcoming": "node cli.js upcoming",
+    "termcheck": "node cli.js termcheck"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "mysql2": "^3.24.3",
+    "pdf-parse": "^2.4.5"
+  }
+}

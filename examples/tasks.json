@@ -1,0 +1,16 @@
+{
+  "syncedAt": "2026-01-04T12:00:00.000Z",
+  "tasks": [
+    { "id": "canvas:1001:9101", "course": "DEMO 101", "courseTitle": "Intro to Examples", "title": "Problem set 1", "points": 50, "dueDate": "2026-01-14", "dueMinutes": 1439, "submitted": false, "noPrep": false, "source": "canvas" },
+    { "id": "canvas:1001:9102", "course": "DEMO 101", "courseTitle": "Intro to Examples", "title": "Midterm project", "points": 150, "dueDate": "2026-01-23", "dueMinutes": 1439, "submitted": false, "noPrep": false, "dueCorrected": true, "source": "canvas" },
+    { "id": "canvas:1001:9103", "course": "DEMO 101", "courseTitle": "Intro to Examples", "title": "Quiz 1", "points": 20, "dueDate": "2026-01-09", "dueMinutes": 1260, "submitted": true, "noPrep": false, "source": "canvas" },
+    { "id": "canvas:1002:9201", "course": "DEMO 202", "courseTitle": "Sample Data Lab", "title": "Lab 1", "points": 25, "dueDate": "2026-01-13", "dueMinutes": 1439, "submitted": false, "noPrep": false, "source": "canvas" },
+    { "id": "canvas:1002:9202", "course": "DEMO 202", "courseTitle": "Sample Data Lab", "title": "Assignment #9202", "points": 40, "dueDate": "2026-01-20", "dueMinutes": 1439, "submitted": false, "noPrep": false, "ambiguousTitle": true, "source": "canvas" },
+    { "id": "canvas:1002:9203", "course": "DEMO 202", "courseTitle": "Sample Data Lab", "title": "Lab report (Assignment)", "points": 100, "dueDate": "2026-02-10", "dueMinutes": 1439, "submitted": false, "noPrep": false, "source": "canvas" },
+    { "id": "canvas:1003:9301", "course": "DEMO 303", "courseTitle": "Online Seminar", "title": "Discussion post 1", "points": 10, "dueDate": "2026-01-16", "dueMinutes": 1439, "submitted": false, "noPrep": false, "source": "canvas" },
+    { "id": "canvas:1003:9302", "course": "DEMO 303", "courseTitle": "Online Seminar", "title": "Final reflection", "points": 100, "dueDate": "2026-02-13", "dueMinutes": 1439, "dueInferred": true, "submitted": false, "noPrep": false, "source": "canvas" },
+    { "id": "canvas:1003:9303", "course": "DEMO 303", "courseTitle": "Online Seminar", "title": "Optional extra credit", "points": 5, "dueDate": null, "dueMinutes": null, "submitted": false, "noPrep": false, "source": "canvas" },
+    { "id": "canvas:1003:9304", "course": "DEMO 303", "courseTitle": "Online Seminar", "title": "Class participation", "points": 20, "dueDate": "2026-02-15", "dueMinutes": 1439, "submitted": false, "noPrep": true, "noPrepReason": "Earned by showing up", "source": "canvas" },
+    { "id": "manual:demo-poster", "course": "DEMO 202", "title": "Poster draft (added by hand)", "points": 0, "fixedHours": 2, "dueDate": "2026-01-22", "dueMinutes": 1439, "notBefore": "2026-01-15", "submitted": false, "source": "manual" }
+  ]
+}

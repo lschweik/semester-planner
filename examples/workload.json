@@ -1,0 +1,14 @@
+{
+  "instructionalWeeks": [
+    { "week": 1, "start": "2026-01-05", "end": "2026-01-11", "load": 1 },
+    { "week": 2, "start": "2026-01-12", "end": "2026-01-18", "load": 1 },
+    { "week": 3, "start": "2026-01-19", "end": "2026-01-25", "load": 1 },
+    { "week": 4, "start": "2026-02-02", "end": "2026-02-08", "load": 1 },
+    { "week": 5, "start": "2026-02-09", "end": "2026-02-15", "load": 0.5 }
+  ],
+  "courses": {
+    "DEMO 101": { "assignmentHoursPerWeek": 3, "readingHoursPerWeek": 1.5 },
+    "DEMO 202": { "assignmentHoursPerWeek": 4, "readingHoursPerWeek": 1 },
+    "DEMO 303": { "async": true, "semesterHours": 24 }
+  }
+}
